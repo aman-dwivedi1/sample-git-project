@@ -3,6 +3,9 @@
   <groupId>org.gitsample</groupId>
   <artifactId>sample-git-project</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+
+  // Added comment in pom.xml
+  
 </project>
 
 
